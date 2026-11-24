@@ -70,7 +70,7 @@ export default function PMDeepDive() {
             What we actually do
           </p>
           <h2 className="text-3xl md:text-5xl font-light leading-[1.1] tracking-[-0.02em] text-gray-900">
-            End-to-end. So you don't have to think about any of it.
+            End-to-end property management. So you don't have to think about any of it.
           </h2>
         </motion.div>
 

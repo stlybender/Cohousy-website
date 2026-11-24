@@ -57,6 +57,7 @@ const footerLinks = {
   ],
   'Company': [
     { title: 'About Cohousy', href: '/about' },
+    { title: 'Blog', href: '/blog' },
     { title: 'Careers', href: '/careers' },
     { title: 'Partner with Us', href: '/partners' }
   ]

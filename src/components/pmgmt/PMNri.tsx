@@ -46,12 +46,22 @@ export default function PMNri() {
             For owners abroad or outside Pune
           </p>
           <h2 className="text-3xl md:text-5xl font-light leading-[1.1] tracking-[-0.02em]">
-            Your Pune home, managed{' '}
-            <em className="not-italic text-accent">from anywhere.</em>
+            NRI property management in Pune.{' '}
+            <em className="not-italic text-accent">From anywhere.</em>
           </h2>
           <p className="mt-7 text-base md:text-lg text-white/60 leading-relaxed">
             Dubai, Singapore, London, Bangalore — distance is the whole problem
             we remove.
+          </p>
+          <p className="mt-4 text-[15px] text-white/60 leading-relaxed">
+            Tax, TDS and paperwork questions? Read our{' '}
+            <a
+              href="/blog/nri-renting-out-flat-pune"
+              className="text-white underline decoration-accent decoration-2 underline-offset-4 hover:text-accent"
+            >
+              guide for NRIs renting out a flat in Pune
+            </a>
+            .
           </p>
         </motion.div>
 

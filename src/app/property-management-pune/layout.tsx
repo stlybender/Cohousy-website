@@ -3,7 +3,7 @@ import { FAQS } from '@/components/pmgmt/faqData'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.cohousy.com'),
-  title: 'Property Management in Pune | Cohousy',
+  title: 'Property Management Company in Pune | Cohousy',
   description:
     'End-to-end property management for Pune homeowners. Tenant sourcing, rent by the 7th, maintenance, taxes, one number to call. NRI-friendly. Mumbai waitlist open.',
   alternates: {

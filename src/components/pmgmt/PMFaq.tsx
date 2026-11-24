@@ -23,7 +23,9 @@ export default function PMFaq() {
             Things you're probably wondering
           </p>
           <h2 className="text-3xl md:text-5xl font-light leading-[1.1] tracking-[-0.02em] text-gray-900">
-            The honest answers.
+            Property management in Pune:{' '}
+            <br className="hidden md:block" />
+            the honest answers.
           </h2>
         </motion.div>
 
@@ -72,6 +74,24 @@ export default function PMFaq() {
             )
           })}
         </ul>
+
+        <p className="mt-10 text-center text-[15px] text-gray-500 leading-relaxed">
+          More for owners:{' '}
+          <a
+            href="/blog/tenant-police-verification-pune"
+            className="text-gray-900 underline decoration-accent decoration-2 underline-offset-4 hover:text-accent"
+          >
+            tenant police verification in Pune
+          </a>{' '}
+          and{' '}
+          <a
+            href="/blog/tenant-not-paying-rent-not-vacating-pune"
+            className="text-gray-900 underline decoration-accent decoration-2 underline-offset-4 hover:text-accent"
+          >
+            what to do if a tenant stops paying
+          </a>
+          .
+        </p>
       </div>
     </section>
   )

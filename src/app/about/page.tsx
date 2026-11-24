@@ -164,7 +164,7 @@ export default function AboutPage() {
                 href="/property-management-pune"
                 className="mt-6 inline-flex items-center gap-2 rounded-full border border-gray-300 bg-white px-6 py-3 text-sm font-medium text-gray-900 transition hover:border-gray-400"
               >
-                See how it works →
+                See our property management in Pune →
               </Link>
             </div>
           </div>

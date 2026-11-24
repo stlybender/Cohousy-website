@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next'
+import { POSTS } from '@/content/blog'
 
 const baseUrl = 'https://www.cohousy.com'
 
@@ -29,6 +30,7 @@ const routes: Array<{
   { path: '/2bhk-flats-in-kharadi-pune', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/3bhk-flats-in-kharadi-pune', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/explore', priority: 0.7, changeFrequency: 'weekly' },
+  { path: '/blog', priority: 0.7, changeFrequency: 'weekly' },
   { path: '/about', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/partners', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/careers', priority: 0.5, changeFrequency: 'monthly' },
@@ -39,10 +41,20 @@ const routes: Array<{
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date()
 
-  return routes.map(({ path, priority, changeFrequency }) => ({
+  const pages: MetadataRoute.Sitemap = routes.map(({ path, priority, changeFrequency }) => ({
     url: `${baseUrl}${path}`,
     lastModified,
     changeFrequency,
     priority,
   }))
+
+  // Blog posts carry their own date so Google sees real freshness, not deploy time.
+  const posts: MetadataRoute.Sitemap = POSTS.map(post => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: new Date(`${post.dateModified}T00:00:00+05:30`),
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }))
+
+  return [...pages, ...posts]
 }

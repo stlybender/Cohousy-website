@@ -9,20 +9,21 @@ export default function PMHero() {
   return (
     <section className="relative bg-white pt-32 md:pt-40 pb-0">
       <div className="mx-auto max-w-6xl px-6 text-center">
-        <motion.p
+        {/* SEO: the H1 carries the keyword. The tagline below keeps its look but is a <p>. */}
+        <motion.h1
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: EASE }}
-          className="mb-8 text-[11px] tracking-[0.32em] uppercase text-gray-500"
+          className="mb-8 text-[11px] font-normal tracking-[0.32em] uppercase text-gray-500"
         >
           <span className="inline-flex items-center gap-3">
             <span className="h-px w-8 bg-gray-300" />
-            Property Management · Pune
+            Property management in Pune
             <span className="h-px w-8 bg-gray-300" />
           </span>
-        </motion.p>
+        </motion.h1>
 
-        <h1 className="mx-auto max-w-4xl">
+        <p className="mx-auto max-w-4xl">
           <Line delay={0.15} className="text-[2.25rem] sm:text-5xl md:text-6xl lg:text-7xl font-light leading-[1.05] tracking-[-0.025em] text-gray-900">
             <span className="font-semibold">Your home.</span>{' '}
             <span className="text-gray-900">Looked after.</span>{' '}
@@ -34,7 +35,7 @@ export default function PMHero() {
           <Line delay={0.95} className="mt-6 md:mt-8 text-base sm:text-lg md:text-xl italic font-light leading-relaxed text-gray-500">
             The way owning property should feel.
           </Line>
-        </h1>
+        </p>
 
         <motion.p
           initial={{ opacity: 0, y: 8 }}

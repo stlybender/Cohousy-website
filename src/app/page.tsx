@@ -59,6 +59,25 @@ export default function Home() {
           intro="Not testimonials we wrote — real reviews published on Google by people who live in our buildings, under their own names. Every one is clickable, so you can verify it yourself."
         />
         <FAQSection />
+        {/* Owner cross-link: crawlable contextual link to the property management page */}
+        <section className="bg-white pb-16 md:pb-20">
+          <div className="mx-auto max-w-4xl px-6">
+            <div className="rounded-2xl border border-gray-200 bg-[#FBFAF7] p-8 md:p-10 text-center">
+              <p className="text-lg md:text-xl font-medium text-gray-900">Own a flat in Pune?</p>
+              <p className="mt-2 text-[15px] md:text-base text-gray-600 leading-relaxed">
+                We look after homes for owners too: the right tenant, rent on time and upkeep handled, even if
+                you live abroad. See our{' '}
+                <a
+                  href="/property-management-pune"
+                  className="text-gray-900 underline decoration-accent decoration-2 underline-offset-4 hover:text-accent"
+                >
+                  property management in Pune
+                </a>
+                .
+              </p>
+            </div>
+          </div>
+        </section>
         <FinalCTASection />
       </div>
 
