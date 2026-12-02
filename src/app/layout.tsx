@@ -166,6 +166,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             gtag('config', 'AW-17638552425');
           `}
         </Script>
+        {/* Google Ads secondary conversions: taps on any WhatsApp or phone link, site-wide */}
+        <Script id="google-ads-contact-clicks" strategy="afterInteractive">
+          {`
+            document.addEventListener('click', function (e) {
+              var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+              if (!a || typeof gtag !== 'function') return;
+              var href = a.getAttribute('href') || '';
+              if (/^https?:\\/\\/(wa\\.me|api\\.whatsapp\\.com)\\//i.test(href)) {
+                gtag('event', 'conversion', {'send_to': 'AW-17638552425/cBSuCICYucMdEOnm29pB'});
+              } else if (/^tel:/i.test(href)) {
+                gtag('event', 'conversion', {'send_to': 'AW-17638552425/VNXSCIOYucMdEOnm29pB'});
+              }
+            }, true);
+          `}
+        </Script>
       </head>
 
       <body className="min-h-screen bg-white text-gray-900 antialiased montserrat selection:bg-blue-100 selection:text-blue-900">
